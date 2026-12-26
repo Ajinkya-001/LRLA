@@ -42,6 +42,14 @@ In the valley preview, RViz shows **Optical flow — FUSED** and **Radar TRN —
 
 The screenshot above is a separate capture. Its **8.16 m** reading is the 3D position error at that instant. The cyan fan illustrates the footprint of a single downward range measurement. The altitude readout comes from Gazebo and the speed comes from LRLA.
 
+## Over open farmland
+
+![Gazebo and RViz side by side as the aircraft crosses open fields near a farm road](assets/farmland-preview.webp)
+
+<p align="center">
+  <em>Farmland, Réunion. Watch the tracked points in the upper-right camera view as the road and field edges pass beneath the aircraft.</em>
+</p>
+
 ## Flight results
 
 ![Horizontal position error over time for three simulated flights](results/comparison.png)
