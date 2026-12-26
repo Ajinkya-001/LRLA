@@ -4,9 +4,9 @@
 
 GeoTerrain generates a static textured landscape with matching visual and collision heightmaps. It uses GDAL to align both inputs in a local UTM grid. There is no ROS, PX4 or LRLA dependency.
 
-![Offline synthetic example showing a shaded river valley](example.png)
+![Synthetic texture, contours and shaded relief of the same river valley](example.png)
 
-The example above is a plotted preview of the generated rasters. It illustrates the terrain geometry and texture.
+The three panels show the same synthetic valley. The contour lines and shaded relief are derived from the exported elevation grid.
 
 ## Try a synthetic valley
 

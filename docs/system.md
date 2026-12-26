@@ -2,7 +2,9 @@
 
 [Overview](../README.md) · [Evaluation](method.md) · [Results](../results/README.md)
 
-![Conceptual top view of the aircraft and its sensor groups](../assets/aircraft.svg)
+![Camera viewing directions and approximate downward footprint](../assets/aircraft.svg)
+
+The schematic shows viewing angles. Camera positions are illustrative. At 100 m above level ground with the optical axis vertical, the downward image covers roughly 140 m across.
 
 The simulated standard VTOL uses four lift rotors and a forward propulsion motor. The survey exercises multicopter flight. A fixed-wing transition requires a separate evaluation.
 
