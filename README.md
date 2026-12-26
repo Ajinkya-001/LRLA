@@ -20,7 +20,7 @@ LRLA sends its estimated position and velocity to PX4 through a synthetic GPS in
 
 ## Inside the simulation
 
-[View the original RViz screenshot](assets/rviz.png)
+![RViz showing the estimated flight path, terrain mesh, nadir camera and live drift readings](assets/rviz.png)
 
 This separate RViz capture shows **8.16 m of 3D error** at one instant. The cyan fan illustrates the range footprint. The RGB inset shows tracked features. The recording associated with this screenshot is unknown. See [how to read the display](docs/system.md).
 
