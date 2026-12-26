@@ -11,6 +11,9 @@ import cv2
 import numpy as np
 from osgeo import gdal, osr
 
+__author__ = "Ajinkya Patil"
+__email__ = "ajinkyapatilckl@gmail.com"
+
 gdal.UseExceptions()
 
 

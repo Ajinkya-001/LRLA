@@ -1,5 +1,7 @@
 # LRLA · Layered Resilient Localization Architecture
 
+**Author and maintainer** · Ajinkya Patil · [ajinkyapatilckl@gmail.com](mailto:ajinkyapatilckl@gmail.com)
+
 LRLA estimates aircraft position during GNSS-denied flight. In this simulation, a VTOL starts from a known location on Réunion, crosses a river valley and flies toward farmland. PX4 flies using the LRLA estimate.
 
 [Flight results](results/README.md) · [Aircraft and navigation](docs/system.md) · [Experimental limits](docs/method.md) · [Build a Gazebo terrain](GeoTerrain/README.md)

@@ -1,5 +1,7 @@
 # GeoTerrain
 
+**Author and maintainer** · Ajinkya Patil · [ajinkyapatilckl@gmail.com](mailto:ajinkyapatilckl@gmail.com)
+
 **Georeferenced RGB image + elevation raster → portable Gazebo Sim world**
 
 GeoTerrain generates a static textured landscape with matching visual and collision heightmaps. It uses GDAL to align both inputs in a local UTM grid. There is no ROS, PX4 or LRLA dependency.
