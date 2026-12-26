@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520">
+<title>Conceptual standard VTOL sensing layout, looking down</title>
+<rect width="1080" height="520" rx="16" fill="#0c1926"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#f2f7fc">
+<text x="44" y="56" font-size="19" fill="#59e4bc" font-weight="bold">LRLA   /   SENSOR LAYOUT</text>
+<text x="1030" y="56" text-anchor="end" font-size="15" fill="#a1b9c9">TOP VIEW   •   CONCEPT ONLY</text>
+<g transform="translate(535,274)">
+<path fill="#204b5a" d="M-19 -65L-181 -175L-32 -175Z M19 -65L181 -175L32 -175Z"/>
+<path fill="#466079" stroke="#93afc7" stroke-width="2" d="M0 -80 L253 35 L251 81 L54 49 L0 70 L-54 49 L-251 81 L-253 35Z"/>
+<path stroke="#8299ad" stroke-width="11" d="M-116 -60V105M116 -60V105"/>
+<g fill="#192f42" fill-opacity=".8" stroke="#8299ad" stroke-width="2">
+<circle cx="-116" cy="-60" r="52"/><circle cx="116" cy="-60" r="52"/>
+<circle cx="-116" cy="105" r="52"/><circle cx="116" cy="105" r="52"/>
+</g>
+<path d="M0 -100 Q49 -85 15 88 L-15 88 Q-49 -85 0 -100" fill="#e87356"/>
+<path stroke="#f3baa6" stroke-width="8" stroke-linecap="round" d="M-41 97H41"/>
+<g fill="#59e4bc" stroke="#0c1926" stroke-width="3">
+<circle cx="-19" cy="-65" r="9"/><circle cx="19" cy="-65" r="9"/>
+<circle cy="40" r="11"/></g>
+<circle r="9" fill="#ffcf84" stroke="#0c1926" stroke-width="3"/>
+</g>
+<path fill="none" stroke="#59e4bc" stroke-width="2" d="M516 209L330 139H44 M535 314L312 414H44"/>
+<path fill="none" stroke="#ffcf84" stroke-width="2" d="M535 274L780 203H1035"/>
+<g font-size="19" font-weight="bold">
+<text x="44" y="122">Forward cameras</text>
+<text x="44" y="397">Downward sensing</text>
+<text x="1035" y="186" text-anchor="end">Flight sensors</text></g>
+<g fill="#a1b9c9" font-size="16">
+<text x="44" y="166">Two monochrome views</text>
+<text x="44" y="190">Visual odometry</text>
+<text x="44" y="441">RGB camera + rangefinder</text>
+<text x="44" y="465">Flow and terrain matching</text>
+<text x="1035" y="230" text-anchor="end">IMU, compass</text>
+<text x="1035" y="254" text-anchor="end">and barometer</text>
+<text x="1035" y="465" text-anchor="end">Illustrative positions only</text>
+</g></g></svg>

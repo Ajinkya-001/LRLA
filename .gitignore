@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.tif
+*.tiff
+*.csv
+*.bag
+*.db3
+*.mcap
+*.mp4
+*.webm
+*.mkv
+.env*
+.venv/
+build/
+runs/

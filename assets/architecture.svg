@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Title: LRLA Pages: 1 -->
+<svg width="770pt" height="273pt"
+ viewBox="0.00 0.00 769.72 272.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 245.36)">
+<title>LRLA</title>
+<polygon fill="#0c1926" stroke="transparent" points="-27.36,27.36 -27.36,-245.36 742.36,-245.36 742.36,27.36 -27.36,27.36"/>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#152c40" stroke="#3b5166" stroke-width="1.3" d="M176.5,-218C176.5,-218 38.5,-218 38.5,-218 32.5,-218 26.5,-212 26.5,-206 26.5,-206 26.5,-192 26.5,-192 26.5,-186 32.5,-180 38.5,-180 38.5,-180 176.5,-180 176.5,-180 182.5,-180 188.5,-186 188.5,-192 188.5,-192 188.5,-206 188.5,-206 188.5,-212 182.5,-218 176.5,-218"/>
+<text text-anchor="middle" x="107.5" y="-195.6" font-family="DejaVu Sans" font-size="13.00" fill="#f2f7fc">Forward pair + IMU</text>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#152c40" stroke="#3b5166" stroke-width="1.3" d="M383,-218C383,-218 265,-218 265,-218 259,-218 253,-212 253,-206 253,-206 253,-192 253,-192 253,-186 259,-180 265,-180 265,-180 383,-180 383,-180 389,-180 395,-186 395,-192 395,-192 395,-206 395,-206 395,-212 389,-218 383,-218"/>
+<text text-anchor="middle" x="324" y="-195.6" font-family="DejaVu Sans" font-size="13.00" fill="#f2f7fc">Visual odometry</text>
+</g>
+<!-- a&#45;&gt;e -->
+<g id="edge1" class="edge">
+<title>a&#45;&gt;e</title>
+<path fill="none" stroke="#89a5ba" d="M188.68,-199C207.27,-199 227.03,-199 245.5,-199"/>
+<polygon fill="#89a5ba" stroke="#89a5ba" points="245.79,-201.45 252.79,-199 245.79,-196.55 245.79,-201.45"/>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#152c40" stroke="#3b5166" stroke-width="1.3" d="M182,-158C182,-158 33,-158 33,-158 27,-158 21,-152 21,-146 21,-146 21,-132 21,-132 21,-126 27,-120 33,-120 33,-120 182,-120 182,-120 188,-120 194,-126 194,-132 194,-132 194,-146 194,-146 194,-152 188,-158 182,-158"/>
+<text text-anchor="middle" x="107.5" y="-135.6" font-family="DejaVu Sans" font-size="13.00" fill="#f2f7fc">Nadir + range + IMU</text>
+</g>
+<!-- f -->
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#152c40" stroke="#3b5166" stroke-width="1.3" d="M381.5,-158C381.5,-158 266.5,-158 266.5,-158 260.5,-158 254.5,-152 254.5,-146 254.5,-146 254.5,-132 254.5,-132 254.5,-126 260.5,-120 266.5,-120 266.5,-120 381.5,-120 381.5,-120 387.5,-120 393.5,-126 393.5,-132 393.5,-132 393.5,-146 393.5,-146 393.5,-152 387.5,-158 381.5,-158"/>
+<text text-anchor="middle" x="324" y="-135.6" font-family="DejaVu Sans" font-size="13.00" fill="#f2f7fc">Ground velocity</text>
+</g>
+<!-- b&#45;&gt;f -->
+<g id="edge3" class="edge">
+<title>b&#45;&gt;f</title>
+<path fill="none" stroke="#89a5ba" d="M194.2,-139C211.66,-139 229.92,-139 247.01,-139"/>
+<polygon fill="#89a5ba" stroke="#89a5ba" points="247.26,-141.45 254.26,-139 247.26,-136.55 247.26,-141.45"/>
+</g>
+<!-- g -->
+<g id="node7" class="node">
+<title>g</title>
+<path fill="#152c40" stroke="#3b5166" stroke-width="1.3" d="M385,-98C385,-98 263,-98 263,-98 257,-98 251,-92 251,-86 251,-86 251,-72 251,-72 251,-66 257,-60 263,-60 263,-60 385,-60 385,-60 391,-60 397,-66 397,-72 397,-72 397,-86 397,-86 397,-92 391,-98 385,-98"/>
+<text text-anchor="middle" x="324" y="-75.6" font-family="DejaVu Sans" font-size="13.00" fill="#f2f7fc">Terrain matching</text>
+</g>
+<!-- b&#45;&gt;g -->
+<g id="edge5" class="edge">
+<title>b&#45;&gt;g</title>
+<path fill="none" stroke="#89a5ba" d="M176.66,-119.93C199.44,-113.56 224.94,-106.43 248.2,-99.92"/>
+<polygon fill="#89a5ba" stroke="#89a5ba" points="248.93,-102.26 255.01,-98.02 247.61,-97.54 248.93,-102.26"/>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#152c40" stroke="#3b5166" stroke-width="1.3" d="M180.5,-98C180.5,-98 34.5,-98 34.5,-98 28.5,-98 22.5,-92 22.5,-86 22.5,-86 22.5,-72 22.5,-72 22.5,-66 28.5,-60 34.5,-60 34.5,-60 180.5,-60 180.5,-60 186.5,-60 192.5,-66 192.5,-72 192.5,-72 192.5,-86 192.5,-86 192.5,-92 186.5,-98 180.5,-98"/>
+<text text-anchor="middle" x="107.5" y="-75.6" font-family="DejaVu Sans" font-size="13.00" fill="#f2f7fc">Imagery + elevation</text>
+</g>
+<!-- c&#45;&gt;g -->
+<g id="edge6" class="edge">
+<title>c&#45;&gt;g</title>
+<path fill="none" stroke="#89a5ba" d="M192.66,-79C209.5,-79 227.14,-79 243.81,-79"/>
+<polygon fill="#89a5ba" stroke="#89a5ba" points="243.89,-81.45 250.89,-79 243.89,-76.55 243.89,-81.45"/>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#152c40" stroke="#3b5166" stroke-width="1.3" d="M203,-38C203,-38 12,-38 12,-38 6,-38 0,-32 0,-26 0,-26 0,-12 0,-12 0,-6 6,0 12,0 12,0 203,0 203,0 209,0 215,-6 215,-12 215,-12 215,-26 215,-26 215,-32 209,-38 203,-38"/>
+<text text-anchor="middle" x="107.5" y="-15.6" font-family="DejaVu Sans" font-size="13.00" fill="#f2f7fc">IMU + compass + pressure</text>
+</g>
+<!-- h -->
+<g id="node8" class="node">
+<title>h</title>
+<path fill="#152c40" stroke="#3b5166" stroke-width="1.3" d="M384,-38C384,-38 264,-38 264,-38 258,-38 252,-32 252,-26 252,-26 252,-12 252,-12 252,-6 258,0 264,0 264,0 384,0 384,0 390,0 396,-6 396,-12 396,-12 396,-26 396,-26 396,-32 390,-38 384,-38"/>
+<text text-anchor="middle" x="324" y="-15.6" font-family="DejaVu Sans" font-size="13.00" fill="#f2f7fc">Inertial estimate</text>
+</g>
+<!-- d&#45;&gt;h -->
+<g id="edge8" class="edge">
+<title>d&#45;&gt;h</title>
+<path fill="none" stroke="#89a5ba" d="M215.12,-19C225.01,-19 234.9,-19 244.47,-19"/>
+<polygon fill="#89a5ba" stroke="#89a5ba" points="244.71,-21.45 251.71,-19 244.71,-16.55 244.71,-21.45"/>
+</g>
+<!-- i -->
+<g id="node9" class="node">
+<title>i</title>
+<path fill="#152c40" stroke="#59e4bc" stroke-width="1.3" d="M545,-135C545,-135 445,-135 445,-135 439,-135 433,-129 433,-123 433,-123 433,-95 433,-95 433,-89 439,-83 445,-83 445,-83 545,-83 545,-83 551,-83 557,-89 557,-95 557,-95 557,-123 557,-123 557,-129 551,-135 545,-135"/>
+<text text-anchor="middle" x="495" y="-112.6" font-family="DejaVu Sans" font-size="13.00" fill="#59e4bc">LRLA</text>
+<text text-anchor="middle" x="495" y="-98.6" font-family="DejaVu Sans" font-size="13.00" fill="#59e4bc">Sensor fusion</text>
+</g>
+<!-- e&#45;&gt;i -->
+<g id="edge2" class="edge">
+<title>e&#45;&gt;i</title>
+<path fill="none" stroke="#89a5ba" d="M373.89,-179.87C381.72,-176.45 389.65,-172.77 397,-169 414.26,-160.14 432.52,-149.27 448.48,-139.23"/>
+<polygon fill="#89a5ba" stroke="#89a5ba" points="450.11,-141.1 454.71,-135.28 447.49,-136.96 450.11,-141.1"/>
+</g>
+<!-- f&#45;&gt;i -->
+<g id="edge4" class="edge">
+<title>f&#45;&gt;i</title>
+<path fill="none" stroke="#89a5ba" d="M393.74,-126.8C404.38,-124.91 415.37,-122.96 426,-121.07"/>
+<polygon fill="#89a5ba" stroke="#89a5ba" points="426.46,-123.48 432.93,-119.84 425.61,-118.65 426.46,-123.48"/>
+</g>
+<!-- g&#45;&gt;i -->
+<g id="edge7" class="edge">
+<title>g&#45;&gt;i</title>
+<path fill="none" stroke="#89a5ba" d="M397.16,-91.81C406.67,-93.5 416.39,-95.22 425.83,-96.9"/>
+<polygon fill="#89a5ba" stroke="#89a5ba" points="425.66,-99.36 432.98,-98.17 426.52,-94.53 425.66,-99.36"/>
+</g>
+<!-- h&#45;&gt;i -->
+<g id="edge9" class="edge">
+<title>h&#45;&gt;i</title>
+<path fill="none" stroke="#89a5ba" d="M373.94,-38.04C381.76,-41.47 389.68,-45.17 397,-49 413.83,-57.8 416.88,-61.96 433,-72 436.73,-74.32 440.59,-76.71 444.48,-79.1"/>
+<polygon fill="#89a5ba" stroke="#89a5ba" points="443.35,-81.28 450.6,-82.85 445.91,-77.1 443.35,-81.28"/>
+</g>
+<!-- j -->
+<g id="node10" class="node">
+<title>j</title>
+<path fill="#152c40" stroke="#ffb467" stroke-width="1.3" d="M703,-135C703,-135 605,-135 605,-135 599,-135 593,-129 593,-123 593,-123 593,-95 593,-95 593,-89 599,-83 605,-83 605,-83 703,-83 703,-83 709,-83 715,-89 715,-95 715,-95 715,-123 715,-123 715,-129 709,-135 703,-135"/>
+<text text-anchor="middle" x="654" y="-112.6" font-family="DejaVu Sans" font-size="13.00" fill="#ffb467">PX4 SITL</text>
+<text text-anchor="middle" x="654" y="-98.6" font-family="DejaVu Sans" font-size="13.00" fill="#ffb467">Flight control</text>
+</g>
+<!-- i&#45;&gt;j -->
+<g id="edge10" class="edge">
+<title>i&#45;&gt;j</title>
+<path fill="none" stroke="#ffb467" d="M557.15,-109C566.48,-109 576.16,-109 585.61,-109"/>
+<polygon fill="#ffb467" stroke="#ffb467" points="585.79,-111.45 592.79,-109 585.79,-106.55 585.79,-111.45"/>
+</g>
+<!-- k -->
+<g id="node11" class="node">
+<title>k</title>
+<path fill="none" stroke="#3b5166" stroke-width="1.3" stroke-dasharray="5,2" d="M701.5,-61C701.5,-61 606.5,-61 606.5,-61 600.5,-61 594.5,-55 594.5,-49 594.5,-49 594.5,-35 594.5,-35 594.5,-29 600.5,-23 606.5,-23 606.5,-23 701.5,-23 701.5,-23 707.5,-23 713.5,-29 713.5,-35 713.5,-35 713.5,-49 713.5,-49 713.5,-55 707.5,-61 701.5,-61"/>
+<text text-anchor="middle" x="654" y="-38.6" font-family="DejaVu Sans" font-size="13.00" fill="#f2f7fc">Error scoring</text>
+</g>
+<!-- i&#45;&gt;k -->
+<g id="edge11" class="edge">
+<title>i&#45;&gt;k</title>
+<path fill="none" stroke="#89a5ba" stroke-dasharray="5,2" d="M557.15,-82.9C571.93,-76.6 587.58,-69.92 601.85,-63.83"/>
+<polygon fill="#89a5ba" stroke="#89a5ba" points="602.83,-66.08 608.3,-61.07 600.9,-61.57 602.83,-66.08"/>
+</g>
+<!-- l -->
+<g id="node12" class="node">
+<title>l</title>
+<path fill="none" stroke="#3b5166" stroke-width="1.3" stroke-dasharray="5,2" d="M543.5,-61C543.5,-61 446.5,-61 446.5,-61 440.5,-61 434.5,-55 434.5,-49 434.5,-49 434.5,-35 434.5,-35 434.5,-29 440.5,-23 446.5,-23 446.5,-23 543.5,-23 543.5,-23 549.5,-23 555.5,-29 555.5,-35 555.5,-35 555.5,-49 555.5,-49 555.5,-55 549.5,-61 543.5,-61"/>
+<text text-anchor="middle" x="495" y="-38.6" font-family="DejaVu Sans" font-size="13.00" fill="#f2f7fc">Gazebo truth</text>
+</g>
+<!-- l&#45;&gt;k -->
+<g id="edge12" class="edge">
+<title>l&#45;&gt;k</title>
+<path fill="none" stroke="#89a5ba" stroke-dasharray="5,2" d="M555.8,-42C566.08,-42 576.82,-42 587.24,-42"/>
+<polygon fill="#89a5ba" stroke="#89a5ba" points="587.4,-44.45 594.4,-42 587.4,-39.55 587.4,-44.45"/>
+</g>
+</g>
+</svg>
