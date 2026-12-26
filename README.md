@@ -1,11 +1,9 @@
 # Layered Resilient Localization Architecture (LRLA)
 
+![Valley crossing in Gazebo alongside the live RViz navigation display](assets/valley-preview.webp)
+
 <p align="center">
-  <a href="assets/valley.mp4"><img src="assets/valley.gif" width="100%" alt="The VTOL crosses the Rivière des Marsouins in Gazebo alongside the live RViz navigation display"></a>
-  <br>
   <em>Crossing the Rivière des Marsouins, Réunion. Gazebo on the left, RViz on the right.</em>
-  <br>
-  <a href="assets/valley.mp4">Full valley clip · 16 seconds · 1440p MP4</a>
 </p>
 
 I built LRLA to see how far a simulated VTOL could fly without a GNSS fix. The aircraft takes off from a known position and heading on the valley rim, follows the river, then heads toward the village and farms. PX4 flies the route using LRLA’s navigation estimate.
