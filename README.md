@@ -1,33 +1,71 @@
-# LRLA · Layered Resilient Localization Architecture
+# Layered Resilient Localization Architecture (LRLA)
 
-**Author and maintainer** · Ajinkya Patil · [ajinkyapatilckl@gmail.com](mailto:ajinkyapatilckl@gmail.com)
+<p align="center">
+  <a href="assets/valley.mp4"><img src="assets/valley.gif" width="100%" alt="The VTOL crosses the Rivière des Marsouins in Gazebo alongside the live RViz navigation display"></a>
+  <br>
+  <em>Crossing the Rivière des Marsouins, Réunion. Gazebo on the left, RViz on the right.</em>
+  <br>
+  <a href="assets/valley.mp4">Full valley clip · 16 seconds · 1440p MP4</a>
+</p>
 
-LRLA estimates aircraft position during GNSS-denied flight. In this simulation, a VTOL starts from a known location on Réunion, crosses a river valley and flies toward farmland. PX4 flies using the LRLA estimate.
+I built LRLA to see how far a simulated VTOL could fly without a GNSS fix. The aircraft takes off from a known position and heading on the valley rim, follows the river, then heads toward the village and farms. PX4 flies the route using LRLA’s navigation estimate.
 
-[Flight results](results/README.md) · [Aircraft and navigation](docs/system.md) · [Experimental limits](docs/method.md) · [Build a Gazebo terrain](GeoTerrain/README.md)
+<p align="center">
+  <img src="https://img.shields.io/badge/ROS_2-Jazzy-22314E?style=flat-square&amp;logo=ros&amp;logoColor=white" alt="ROS 2 Jazzy">
+  <img src="https://img.shields.io/badge/PX4-SITL-222222?style=flat-square" alt="PX4 SITL">
+  <img src="https://img.shields.io/badge/Gazebo-Harmonic-E56B00?style=flat-square" alt="Gazebo Harmonic">
+</p>
 
-![Horizontal position error over time for three recorded flights](results/comparison.png)
+## System capabilities
 
-In one recorded flight, **run 24**, the median sampled horizontal position error was **2.05 m** over **319 seconds of simulated time**. The 95th percentile was **2.48 m**. This result applies to a known launch site, a simulated aircraft and an external terrain reference. The recordings differ in coverage and configuration.
+| Component | What it does |
+| --- | --- |
+| Visual-inertial odometry | OpenVINS tracks relative motion using two forward cameras and the IMU. |
+| Optical flow | The downward camera tracks ground features. Gyroscope readings compensate for rotation and measured range gives the motion a scale in metres. |
+| Visual terrain matching | ALIKED and LightGlue match features in the downward view to reference imagery. The system also supports coarse image registration. |
+| Elevation matching | A terrain filter compares measured ground clearance with the elevation map to constrain position drift. |
+| Flight control | PX4 receives LRLA position and velocity through its GPS interface and heading through external vision. Gazebo’s satellite positioning is disabled from startup. |
 
-## Closing the flight loop
+## Architecture
 
-![Sensor inputs, navigation estimates, PX4 control and separate truth evaluation](assets/architecture.svg)
+<p align="center">
+  <img src="assets/architecture.svg" width="700" alt="Simulated sensors feed motion estimation and terrain matching. Fusion supplies PX4 with navigation updates. A separate evaluation compares the estimate with Gazebo ground truth.">
+</p>
 
-The simulation uses ROS 2 Jazzy, Gazebo and PX4 SITL. The aircraft starts with a known position and heading. Forward cameras track motion. A downward camera, angular rates and measured range provide ground velocity. Visual registration and terrain elevation comparisons provide opportunities to correct accumulated drift.
+Gazebo renders the valley using IGN aerial photography and elevation data. LRLA searches a different map built from Sentinel-2 imagery and the Copernicus GLO-30 elevation model. A field boundary or patch of forest can look quite different in the two views.
 
-LRLA sends its estimated position and velocity to PX4 through a synthetic GPS interface and supplies heading through external vision. PX4 runs its onboard estimator and stabilizes the aircraft. Gazebo truth is reserved for evaluation and visualization. [See what GNSS denial means in this experiment](docs/method.md).
+[Aircraft and sensor layout](docs/system.md) · [Map sources and test conditions](docs/method.md)
 
-## Inside the simulation
+## Reading the flight display
 
-![RViz showing the estimated flight path, terrain mesh, nadir camera and live drift readings](assets/rviz.png)
+![RViz showing the terrain mesh, tracked features, aircraft path and position error](assets/rviz.png)
 
-This separate RViz capture shows **8.16 m of 3D error** at one instant. The cyan fan illustrates the range footprint. The RGB inset shows tracked features. The recording associated with this screenshot is unknown. See [how to read the display](docs/system.md).
+In the valley preview, RViz shows **Optical flow — FUSED** and **Radar TRN — FUSED** while **Visual TRN — NO FIX** is visible. The feature tracks in the camera inset show image motion. A map fix requires a separate match.
 
-## Build a world of your own
+The screenshot above is a separate capture. Its **8.16 m** reading is the 3D position error at that instant. The cyan fan illustrates the footprint of a single downward range measurement. The altitude readout comes from Gazebo and the speed comes from LRLA.
 
-[GeoTerrain](GeoTerrain/README.md) is the standalone open-source component in this repository. Supply a georeferenced RGB image and an elevation raster to generate a textured Gazebo world with collision geometry. A synthetic example runs offline.
+## Flight results
 
-![Synthetic valley texture, elevation contours and shaded relief](GeoTerrain/example.png)
+![Horizontal position error over time for three simulated flights](results/comparison.png)
 
-The LRLA navigation implementation, vehicle configuration and raw flight records remain private. See [scope and attribution](NOTICE.md).
+| Flight | Simulated time | Median horizontal error | 95th percentile | Maximum observed |
+| --- | ---: | ---: | ---: | ---: |
+| 24 · Headless | 319.35 s | 2.05 m | 2.48 m | 2.82 m |
+| 25 · Partial route | 233.90 s | 0.94 m | 1.35 m | 1.55 m |
+| 26 · Presentation | 261.07 s | 1.03 m | 1.72 m | 1.90 m |
+
+These are three separate multicopter-mode flights with different route coverage. Run 25 ended before the farms. Run 26 has no positive visual fix in the sampled status data, so its error figures alone tell us little about the benefit of image matching. Fixed-wing transition and real flight remain untested.
+
+[Flight tracks, 3D errors and distributions](results/README.md) · [How the errors were measured](docs/method.md#scoring)
+
+## GeoTerrain
+
+[GeoTerrain](GeoTerrain/README.md) builds a textured Gazebo world with collision geometry from a georeferenced RGB image and an elevation raster. The included example runs offline.
+
+![Synthetic valley used in the GeoTerrain example, with elevation contours and shaded relief](GeoTerrain/example.png)
+
+GeoTerrain is available under the [MIT license](GeoTerrain/LICENSE). The LRLA navigation code, vehicle configuration and raw flight logs remain private. See [scope and attribution](NOTICE.md).
+
+## Author
+
+**Ajinkya Patil** · [GitHub](https://github.com/Ajinkya-001) · [LinkedIn](https://www.linkedin.com/in/ajinkya-patil-728a19313/) · [ajinkyapatilckl@gmail.com](mailto:ajinkyapatilckl@gmail.com)
